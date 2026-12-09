@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Void</title>
+        <link rel="stylesheet" href="style.css" />
+
+        <!-- Font Awesome untuk ikon -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        />
+
+        <!-- Google Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <div class="container">
+            <!-- HEADER -->
+            <header class="header">
+                <div class="header-left">
+                    <img src="assets/Sunnyy.png" class="avatar" alt="Avatar" />
+                    <div class="brand">
+                        <h2>Void</h2>
+                        <nav class="nav">
+                            <a href="#home">About</a>
+                            <span>|</span>
+                            <a href="#project">Project</a>
+                            <span>|</span>
+                            <a href="#contact">Contact</a>
+                        </nav>
+                    </div>
+                </div>
+                <div class="header-icons">
+                    <button id="theme-toggle" aria-label="Ganti tema">
+                        <i class="fa-regular fa-moon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- INTRODUCTION -->
+            <main class="home">
+                <!-- HOME -->
+                <section id="home" class="page centered-page active">
+                    <div class="intro">
+                        <h1>Hello, I'm</h1>
+                        <div class="name-list">
+                            <strong>Void</strong>
+                        </div>
+                        <p>Nothing for now, maybe one day.</p>
+                    </div>
+                </section>
+
+                <!-- PROJECT -->
+                <section id="project" class="page centered-page active">
+                    <div class="project-content">
+                        <h1 class="page-title">Projects</h1>
+                        <div class="category-list">
+                            <!-- CATEGORY A -->
+                            <details class="category" name="project-category">
+                                <summary>Category Project 1</summary>
+                                <div class="category-content">
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 1"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>Nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 2"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>Nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 3"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>Nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </details>
+                            <!-- CATEGORY B -->
+                            <details class="category" name="project-category">
+                                <summary>Category Project 2</summary>
+                                <div class="category-content">
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 1"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>Nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 2"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </details>
+                            <!-- CATEGORY C -->
+                            <details class="category" name="project-category">
+                                <summary>Category Project 3</summary>
+                                <div class="category-content">
+                                    <div class="project-preview">
+                                        <img
+                                            src="assets/Sunnyy.png"
+                                            alt="Project 1"
+                                        />
+                                        <div class="project-info">
+                                            <h3>Title Project</h3>
+                                            <p>Nothing now, coming soon.</p>
+                                            <a href="#">View →</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONTACT -->
+                <section id="contact" class="page centered-page">
+                    <div class="contact-content">
+                        <h1>Find me on</h1>
+                        <div class="social-links">
+                            <a
+                                href="https://github.com/14mme"
+                                class="social-item"
+                            >
+                                <i class="fa-brands fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a
+                                href="mailto:adriyadwi19@gmail.com"
+                                class="social-item"
+                            >
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <p>2026</p>
+                </div>
+            </footer>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
